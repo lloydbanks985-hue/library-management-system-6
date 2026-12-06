@@ -1,9 +1,9 @@
-# <Project Name>
+# <Project Name> Library Management Systems
 
 > One-line pitch. Aligned with **SDG <number>: <goal name>** (e.g. SDG 4: Quality Education).
 
 ## Live Demo
-- Frontend: https://<your-client-url>
+- Frontend: https://<your-client-url> https://mystic-hub-dev.github.io/foodie/
 - Backend API: https://<your-api-url>
 - Demo video / slides: <link> https://canva.link/e07x42yvd7utd75
 
