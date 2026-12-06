@@ -5,8 +5,7 @@
 ## Live Demo
 - Frontend: https://<your-client-url> https://mystic-hub-dev.github.io/foodie/
 - Backend API: https://<your-api-url>
-- Demo video / slides: <link> https://canva.link/e07x42yvd7utd75
-
+- Demo video / slides: <link> https://canva.link/teagby5skixphf5
 ## Features
 - [ ] Authentication (register, login, role-based access: reader / librarian)
 - [ ] Book catalogue with search and filters
