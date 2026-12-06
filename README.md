@@ -5,7 +5,7 @@
 ## Live Demo
 - Frontend: https://<your-client-url>
 - Backend API: https://<your-api-url>
-- Demo video / slides: <link>
+- Demo video / slides: <link> https://canva.link/e07x42yvd7utd75
 
 ## Features
 - [ ] Authentication (register, login, role-based access: reader / librarian)
